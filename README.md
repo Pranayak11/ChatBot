@@ -1,2 +1,2 @@
 # ChatBot
-AMLGO LABS Chatbot
+Chatbot
